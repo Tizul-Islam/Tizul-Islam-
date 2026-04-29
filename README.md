@@ -1,54 +1,61 @@
-# Tizul-Islam-
-# Hi there, I'm K.M Tizul Islam 👋
+# <img src="https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" width="30px"> I'm K.M Tizul Islam
 
-### 👨‍💻 Software Engineer | React & Node.js Developer
-
-I am a **Computer Science graduate**[cite: 1] with experience in building scalable, data-driven web applications[cite: 1]. I specialize in **Frontend development with React** and **Backend development with Node.js and SQL/NoSQL databases**[cite: 1].
-
----
-
-### 🛠️ Technical Skills
-
-- **Languages:** JavaScript, SQL[cite: 1]
-- **Frontend:** React.js, Next.js, Tailwind CSS, HTML5, CSS3[cite: 1]
-- **Backend:** Node.js, Express.js[cite: 1]
-- **Databases:** MongoDB, PostgreSQL, MySQL[cite: 1]
-- **Tools & Platforms:** Git, Postman, Vercel, Netlify[cite: 1]
+### <img src="https://media.giphy.com/media/WUl0AWGqfWkK/giphy.gif" width="20px"> I am a 
+<p align="left">
+  <a href="https://github.com/Tizul-Islam">
+    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=36BCF7&width=435&lines=Software+Engineer;Full-Stack+Web+Developer;React+JS+Expert;Problem+Solver" alt="Typing SVG" />
+  </a>
+</p>
 
 ---
 
-### 💼 Work Experience
-
-- **Junior Front End Developer (Intern)** at **Zensoft Lab**[cite: 1]
-  - *June 2025 – November 2025*[cite: 1]
-  - Developed responsive UI using **React.js** and animations like **Framer Motion**[cite: 1].
-  - Integrated APIs and dynamic content for projects like *Amader Shikkha* and *ANT2025*[cite: 1].
-
----
-
-### 🚀 Featured Projects
-
-- **[Amader Shikkha](https://amadershikkha.com/)** – Multi-Tenant Education Management Platform using React 19 & Firebase[cite: 1].
-- **[ANT2025](https://ant2025.com/)** – B2B E-commerce & Shop Management System with JWT Authentication[cite: 1].
-- **[IMC-Solution](https://imc-solution.com/)** – Business solutions platform built with React and Tailwind CSS[cite: 1].
+### 💫 About Me:
+- 🔭 I’m currently working on **Full-Stack Web Development** projects.
+- 🌱 I’m a **Computer Science Graduate** from **Green University of Bangladesh**.
+- ⚡ I have experience as a **Junior Front End Developer** at **Zensoft Lab**[cite: 1].
+- 🎮 Fun Fact: I love playing Cricket, Football, and Video Games[cite: 1].
 
 ---
 
-### 🎓 Education
+### 🛠️ Tech Stack & Tools:
+<p align="left">
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
+  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
+  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" />
+  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" />
+  <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" />
+  <img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white" />
+  <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
+</p>
 
-- **B.Sc. in Computer Science and Engineering**[cite: 1]
-  - Green University of Bangladesh | CGPA: 2.75[cite: 1]
+---
+
+### 📊 GitHub Analytics:
+<p align="center">
+  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=Tizul-Islam&show_icons=true&theme=radical&include_all_commits=true&count_private=true" />
+  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Tizul-Islam&layout=compact&langs_count=7&theme=radical" />
+</p>
+
+---
+
+### 🚀 Top Projects:
+| Project Name | Tech Stack | Link |
+| :--- | :--- | :--- |
+| **Amader Shikkha** | React 19, Firebase, Tailwind[cite: 1] | [Live Demo](https://amadershikkha.com/) |
+| **ANT-B2B Ecommerce** | React, JWT, Axios[cite: 1] | [Live Demo](https://ant2025.com/) |
+| **IMC-SOLUTION** | React, Tailwind CSS[cite: 1] | [Live Demo](https://imc-solution.com/) |
+| **Zensoft Lab** | React, Jitsi SDK, Axios[cite: 1] | [Live Demo](https://zensoftlab.com/) |
 
 ---
 
 ### 📫 Connect with me:
-
-- **LinkedIn:** [linkedin.com/in/tizul-islam](https://linkedin.com/in/tizul-islam)[cite: 1]
-- **Email:** [tizulislamtt@gmail.com](mailto:tizulislamtt@gmail.com)[cite: 1]
-- **Portfolio:** [github.com/Tizul-Islam](https://github.com/Tizul-Islam)[cite: 1]
+<p align="left">
+<a href="https://linkedin.com/in/tizul-islam" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="tizul-islam" height="30" width="40" /></a>
+<a href="mailto:tizulislamtt@gmail.com" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/gmail.svg" alt="tizulislamtt" height="30" width="40" /></a>
+</p>
 
 ---
-
-### ⚡ Fun Fact
-- I love playing Cricket, Football, and Video Games 🎮[cite: 1].
-- Former member of Green University Computer Club (GUCC)[cite: 1].
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer" />
+</p>
